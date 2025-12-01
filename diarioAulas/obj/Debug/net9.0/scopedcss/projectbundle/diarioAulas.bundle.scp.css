@@ -1,0 +1,49 @@
+/* _content/diarioAulas/Pages/Shared/_Layout.cshtml.rz.scp.css */
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-lhwwjbpy8l] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a[b-lhwwjbpy8l] {
+  color: #0077cc;
+}
+
+.btn-primary[b-lhwwjbpy8l] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-lhwwjbpy8l], .nav-pills .show > .nav-link[b-lhwwjbpy8l] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-lhwwjbpy8l] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-lhwwjbpy8l] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-lhwwjbpy8l] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-lhwwjbpy8l] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-lhwwjbpy8l] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}
